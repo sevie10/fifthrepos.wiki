@@ -4,7 +4,7 @@ Responsibilities:
 * Initial loading of code into the master. Then sync to the GitHub in the repository.
 * Develop [feat_cheque1](https://github.com/sevie10/fifthrepos/wiki/feat_cheque1)
 * Merge code to master
-* Develop wiki page [(Project title)](https://github.com/sevie10/fifthrepos/wiki/Project-Title:-fifthrepos-%E2%80%93-Banking-Application)
+* Develop wiki page [(Project title)](https://github.com/sevie10/fifthrepos/wiki/fifthrepos-%E2%80%93-Banking-Application)
 
 **Jacob Thiele**
 
